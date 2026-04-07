@@ -1,0 +1,115 @@
+<mxGraphModel><root><mxCell id="0"/><mxCell id="1" parent="0"/>
+
+<!-- START -->
+<mxCell id="2" value="START" style="ellipse;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontStyle=1;fontSize=13;" vertex="1" parent="1">
+  <mxGeometry x="275" y="20" width="150" height="50" as="geometry"/>
+</mxCell>
+
+<!-- Step 1: HR Enters Employee Details -->
+<mxCell id="3" value="HR Manager Enters&#xa;Employee Details" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=12;" vertex="1" parent="1">
+  <mxGeometry x="250" y="110" width="200" height="60" as="geometry"/>
+</mxCell>
+
+<!-- Decision: Details Valid? -->
+<mxCell id="4" value="Details Valid?" style="rhombus;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=12;fontStyle=1;" vertex="1" parent="1">
+  <mxGeometry x="235" y="210" width="230" height="70" as="geometry"/>
+</mxCell>
+
+<!-- Invalid Details -->
+<mxCell id="5" value="Invalid Details&#xa;(Correct &amp; Re-enter)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;fontSize=12;" vertex="1" parent="1">
+  <mxGeometry x="530" y="215" width="150" height="60" as="geometry"/>
+</mxCell>
+
+<!-- Loop back -->
+<mxCell id="14" value="" style="edgeStyle=orthogonalEdgeStyle;" edge="1" source="5" target="3" parent="1">
+  <mxGeometry relative="1" as="geometry">
+    <Array as="points">
+      <mxPoint x="760" y="245"/>
+      <mxPoint x="760" y="80"/>
+      <mxPoint x="350" y="80"/>
+    </Array>
+  </mxGeometry>
+</mxCell>
+
+<!-- Step 2: System Calculates Salary -->
+<mxCell id="6" value="System Calculates Salary&#xa;Based on Rules" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=12;" vertex="1" parent="1">
+  <mxGeometry x="250" y="320" width="200" height="60" as="geometry"/>
+</mxCell>
+
+<!-- Step 3: Include Bonuses & Deductions -->
+<mxCell id="7" value="System Includes Bonuses&#xa;&amp; Deductions" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=12;" vertex="1" parent="1">
+  <mxGeometry x="250" y="420" width="200" height="60" as="geometry"/>
+</mxCell>
+
+<!-- Step 4: HR Verifies Data -->
+<mxCell id="8" value="HR Manager&#xa;Verifies the Data" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=12;" vertex="1" parent="1">
+  <mxGeometry x="250" y="520" width="200" height="60" as="geometry"/>
+</mxCell>
+
+<!-- Decision: Data Approved? -->
+<mxCell id="9" value="Data Approved?" style="rhombus;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=12;fontStyle=1;" vertex="1" parent="1">
+  <mxGeometry x="235" y="620" width="230" height="70" as="geometry"/>
+</mxCell>
+
+<!-- Not Approved -->
+<mxCell id="10" value="Corrections Needed&#xa;(Update Data)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;fontSize=12;" vertex="1" parent="1">
+  <mxGeometry x="530" y="625" width="150" height="60" as="geometry"/>
+</mxCell>
+
+<!-- Loop back to Calculate -->
+<mxCell id="15" value="" style="edgeStyle=orthogonalEdgeStyle;" edge="1" source="10" target="6" parent="1">
+  <mxGeometry relative="1" as="geometry">
+    <Array as="points">
+      <mxPoint x="760" y="655"/>
+      <mxPoint x="760" y="350"/>
+    </Array>
+  </mxGeometry>
+</mxCell>
+
+<!-- Step 5: Generate Payslips -->
+<mxCell id="11" value="System Generates&#xa;Payslips" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=12;" vertex="1" parent="1">
+  <mxGeometry x="250" y="730" width="200" height="60" as="geometry"/>
+</mxCell>
+
+<!-- Step 6: Process Salary Payments -->
+<mxCell id="12" value="System Processes&#xa;Salary Payments" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=12;" vertex="1" parent="1">
+  <mxGeometry x="250" y="830" width="200" height="60" as="geometry"/>
+</mxCell>
+
+<!-- END -->
+<mxCell id="13" value="END" style="ellipse;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;fontStyle=1;fontSize=13;" vertex="1" parent="1">
+  <mxGeometry x="275" y="930" width="150" height="50" as="geometry"/>
+</mxCell>
+
+<!-- ARROWS -->
+<mxCell id="20" edge="1" source="2" target="3" parent="1"><mxGeometry relative="1" as="geometry"/></mxCell>
+<mxCell id="21" edge="1" source="3" target="4" parent="1"><mxGeometry relative="1" as="geometry"/></mxCell>
+
+<!-- Details No -->
+<mxCell id="22" value="No" style="edgeStyle=orthogonalEdgeStyle;" edge="1" source="4" target="5" parent="1">
+  <mxGeometry relative="1" as="geometry"/>
+</mxCell>
+
+<!-- Details Yes -->
+<mxCell id="23" value="Yes" style="edgeStyle=orthogonalEdgeStyle;" edge="1" source="4" target="6" parent="1">
+  <mxGeometry relative="1" as="geometry"/>
+</mxCell>
+
+<mxCell id="24" edge="1" source="6" target="7" parent="1"><mxGeometry relative="1" as="geometry"/></mxCell>
+<mxCell id="25" edge="1" source="7" target="8" parent="1"><mxGeometry relative="1" as="geometry"/></mxCell>
+<mxCell id="26" edge="1" source="8" target="9" parent="1"><mxGeometry relative="1" as="geometry"/></mxCell>
+
+<!-- Data No -->
+<mxCell id="27" value="No" style="edgeStyle=orthogonalEdgeStyle;" edge="1" source="9" target="10" parent="1">
+  <mxGeometry relative="1" as="geometry"/>
+</mxCell>
+
+<!-- Data Yes -->
+<mxCell id="28" value="Yes" style="edgeStyle=orthogonalEdgeStyle;" edge="1" source="9" target="11" parent="1">
+  <mxGeometry relative="1" as="geometry"/>
+</mxCell>
+
+<mxCell id="29" edge="1" source="11" target="12" parent="1"><mxGeometry relative="1" as="geometry"/></mxCell>
+<mxCell id="30" edge="1" source="12" target="13" parent="1"><mxGeometry relative="1" as="geometry"/></mxCell>
+
+</root></mxGraphModel>

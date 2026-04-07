@@ -1,0 +1,114 @@
+<mxGraphModel><root><mxCell id="0"/><mxCell id="1" parent="0"/>
+
+<!-- START -->
+<mxCell id="2" value="START" style="ellipse;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontStyle=1;fontSize=13;" vertex="1" parent="1">
+  <mxGeometry x="275" y="20" width="150" height="50" as="geometry"/>
+</mxCell>
+
+<!-- Step 1: Browse Restaurants & Menus -->
+<mxCell id="3" value="User Browses Restaurants&#xa;&amp; Menus" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=12;" vertex="1" parent="1">
+  <mxGeometry x="250" y="110" width="200" height="60" as="geometry"/>
+</mxCell>
+
+<!-- Step 2: Select Food & Add to Cart -->
+<mxCell id="4" value="User Selects Food Items&#xa;&amp; Adds to Cart" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=12;" vertex="1" parent="1">
+  <mxGeometry x="250" y="210" width="200" height="60" as="geometry"/>
+</mxCell>
+
+<!-- Decision: Continue Ordering? -->
+<mxCell id="5" value="Add More Items?" style="rhombus;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=12;fontStyle=1;" vertex="1" parent="1">
+  <mxGeometry x="235" y="310" width="230" height="70" as="geometry"/>
+</mxCell>
+
+<!-- Loop back -->
+<mxCell id="14" value="Yes" style="edgeStyle=orthogonalEdgeStyle;" edge="1" source="5" target="3" parent="1">
+  <mxGeometry relative="1" as="geometry">
+    <Array as="points">
+      <mxPoint x="100" y="345"/>
+      <mxPoint x="100" y="140"/>
+    </Array>
+  </mxGeometry>
+</mxCell>
+
+<!-- Step 3: Confirm Order & Make Payment -->
+<mxCell id="6" value="User Confirms Order&#xa;&amp; Makes Payment" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=12;" vertex="1" parent="1">
+  <mxGeometry x="250" y="420" width="200" height="60" as="geometry"/>
+</mxCell>
+
+<!-- Decision: Payment Successful? -->
+<mxCell id="7" value="Payment Successful?" style="rhombus;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=12;fontStyle=1;" vertex="1" parent="1">
+  <mxGeometry x="235" y="520" width="230" height="70" as="geometry"/>
+</mxCell>
+
+<!-- Payment Failed -->
+<mxCell id="8" value="Payment Failed&#xa;(Retry / Cancel)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;fontSize=12;" vertex="1" parent="1">
+  <mxGeometry x="530" y="525" width="150" height="60" as="geometry"/>
+</mxCell>
+
+<!-- Step 4: System Sends Order to Restaurant -->
+<mxCell id="9" value="System Sends Order&#xa;to Restaurant" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=12;" vertex="1" parent="1">
+  <mxGeometry x="250" y="630" width="200" height="60" as="geometry"/>
+</mxCell>
+
+<!-- Step 5: System Assigns Delivery Rider -->
+<mxCell id="10" value="System Assigns&#xa;Delivery Rider" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=12;" vertex="1" parent="1">
+  <mxGeometry x="250" y="730" width="200" height="60" as="geometry"/>
+</mxCell>
+
+<!-- Step 6: User Tracks Order -->
+<mxCell id="11" value="User Tracks Order&#xa;in Real Time" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=12;" vertex="1" parent="1">
+  <mxGeometry x="250" y="830" width="200" height="60" as="geometry"/>
+</mxCell>
+
+<!-- Decision: Order Delivered? -->
+<mxCell id="12" value="Order Delivered?" style="rhombus;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=12;fontStyle=1;" vertex="1" parent="1">
+  <mxGeometry x="235" y="930" width="230" height="70" as="geometry"/>
+</mxCell>
+
+<!-- Not yet loop -->
+<mxCell id="15" value="No" style="edgeStyle=orthogonalEdgeStyle;" edge="1" source="12" target="11" parent="1">
+  <mxGeometry relative="1" as="geometry">
+    <Array as="points">
+      <mxPoint x="100" y="965"/>
+      <mxPoint x="100" y="860"/>
+    </Array>
+  </mxGeometry>
+</mxCell>
+
+<!-- END -->
+<mxCell id="13" value="END" style="ellipse;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;fontStyle=1;fontSize=13;" vertex="1" parent="1">
+  <mxGeometry x="275" y="1040" width="150" height="50" as="geometry"/>
+</mxCell>
+
+<!-- ARROWS -->
+<mxCell id="20" edge="1" source="2" target="3" parent="1"><mxGeometry relative="1" as="geometry"/></mxCell>
+<mxCell id="21" edge="1" source="3" target="4" parent="1"><mxGeometry relative="1" as="geometry"/></mxCell>
+<mxCell id="22" edge="1" source="4" target="5" parent="1"><mxGeometry relative="1" as="geometry"/></mxCell>
+
+<!-- No -> Checkout -->
+<mxCell id="23" value="No" style="edgeStyle=orthogonalEdgeStyle;" edge="1" source="5" target="6" parent="1">
+  <mxGeometry relative="1" as="geometry"/>
+</mxCell>
+
+<mxCell id="24" edge="1" source="6" target="7" parent="1"><mxGeometry relative="1" as="geometry"/></mxCell>
+
+<!-- Payment No -->
+<mxCell id="25" value="No" style="edgeStyle=orthogonalEdgeStyle;" edge="1" source="7" target="8" parent="1">
+  <mxGeometry relative="1" as="geometry"/>
+</mxCell>
+
+<!-- Payment Yes -->
+<mxCell id="26" value="Yes" style="edgeStyle=orthogonalEdgeStyle;" edge="1" source="7" target="9" parent="1">
+  <mxGeometry relative="1" as="geometry"/>
+</mxCell>
+
+<mxCell id="27" edge="1" source="9" target="10" parent="1"><mxGeometry relative="1" as="geometry"/></mxCell>
+<mxCell id="28" edge="1" source="10" target="11" parent="1"><mxGeometry relative="1" as="geometry"/></mxCell>
+<mxCell id="29" edge="1" source="11" target="12" parent="1"><mxGeometry relative="1" as="geometry"/></mxCell>
+
+<!-- Delivered Yes -->
+<mxCell id="30" value="Yes" style="edgeStyle=orthogonalEdgeStyle;" edge="1" source="12" target="13" parent="1">
+  <mxGeometry relative="1" as="geometry"/>
+</mxCell>
+
+</root></mxGraphModel>

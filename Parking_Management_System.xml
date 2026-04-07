@@ -1,0 +1,104 @@
+<mxGraphModel><root><mxCell id="0"/><mxCell id="1" parent="0"/>
+
+<!-- START -->
+<mxCell id="2" value="START" style="ellipse;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontStyle=1;fontSize=13;" vertex="1" parent="1">
+  <mxGeometry x="275" y="20" width="150" height="50" as="geometry"/>
+</mxCell>
+
+<!-- Step 1: Driver Checks Available Slots -->
+<mxCell id="3" value="Driver Checks for&#xa;Available Parking Slots" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=12;" vertex="1" parent="1">
+  <mxGeometry x="250" y="110" width="200" height="60" as="geometry"/>
+</mxCell>
+
+<!-- Step 2: System Displays Available Options -->
+<mxCell id="4" value="System Displays&#xa;Available Options" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=12;" vertex="1" parent="1">
+  <mxGeometry x="250" y="210" width="200" height="60" as="geometry"/>
+</mxCell>
+
+<!-- Decision: Slots Available? -->
+<mxCell id="5" value="Slots Available?" style="rhombus;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=12;fontStyle=1;" vertex="1" parent="1">
+  <mxGeometry x="235" y="310" width="230" height="70" as="geometry"/>
+</mxCell>
+
+<!-- No Slots -->
+<mxCell id="6" value="No Slots Available&#xa;(Show Message)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;fontSize=12;" vertex="1" parent="1">
+  <mxGeometry x="530" y="315" width="150" height="60" as="geometry"/>
+</mxCell>
+
+<!-- Step 3: Driver Selects Parking Slot -->
+<mxCell id="7" value="Driver Selects&#xa;a Parking Slot" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=12;" vertex="1" parent="1">
+  <mxGeometry x="250" y="420" width="200" height="60" as="geometry"/>
+</mxCell>
+
+<!-- Step 4: Driver Confirms Reservation -->
+<mxCell id="8" value="Driver Confirms&#xa;the Reservation" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=12;" vertex="1" parent="1">
+  <mxGeometry x="250" y="520" width="200" height="60" as="geometry"/>
+</mxCell>
+
+<!-- Decision: Slot Still Available? -->
+<mxCell id="9" value="Slot Still Available?" style="rhombus;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=12;fontStyle=1;" vertex="1" parent="1">
+  <mxGeometry x="235" y="620" width="230" height="70" as="geometry"/>
+</mxCell>
+
+<!-- Slot Taken -->
+<mxCell id="10" value="Slot Already Taken&#xa;(Select Again)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;fontSize=12;" vertex="1" parent="1">
+  <mxGeometry x="530" y="625" width="150" height="60" as="geometry"/>
+</mxCell>
+
+<!-- Step 5: System Allocates Slot -->
+<mxCell id="11" value="System Allocates&#xa;the Parking Slot" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=12;" vertex="1" parent="1">
+  <mxGeometry x="250" y="730" width="200" height="60" as="geometry"/>
+</mxCell>
+
+<!-- Step 6: System Sends Booking Confirmation -->
+<mxCell id="12" value="System Sends Booking&#xa;Confirmation to Driver" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=12;" vertex="1" parent="1">
+  <mxGeometry x="250" y="830" width="200" height="60" as="geometry"/>
+</mxCell>
+
+<!-- END -->
+<mxCell id="13" value="END" style="ellipse;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;fontStyle=1;fontSize=13;" vertex="1" parent="1">
+  <mxGeometry x="275" y="930" width="150" height="50" as="geometry"/>
+</mxCell>
+
+<!-- ARROWS -->
+<mxCell id="20" edge="1" source="2" target="3" parent="1"><mxGeometry relative="1" as="geometry"/></mxCell>
+<mxCell id="21" edge="1" source="3" target="4" parent="1"><mxGeometry relative="1" as="geometry"/></mxCell>
+<mxCell id="22" edge="1" source="4" target="5" parent="1"><mxGeometry relative="1" as="geometry"/></mxCell>
+
+<!-- Slots No -->
+<mxCell id="23" value="No" style="edgeStyle=orthogonalEdgeStyle;" edge="1" source="5" target="6" parent="1">
+  <mxGeometry relative="1" as="geometry"/>
+</mxCell>
+
+<!-- Slots Yes -->
+<mxCell id="24" value="Yes" style="edgeStyle=orthogonalEdgeStyle;" edge="1" source="5" target="7" parent="1">
+  <mxGeometry relative="1" as="geometry"/>
+</mxCell>
+
+<mxCell id="25" edge="1" source="7" target="8" parent="1"><mxGeometry relative="1" as="geometry"/></mxCell>
+<mxCell id="26" edge="1" source="8" target="9" parent="1"><mxGeometry relative="1" as="geometry"/></mxCell>
+
+<!-- Slot Taken No -->
+<mxCell id="27" value="No" style="edgeStyle=orthogonalEdgeStyle;" edge="1" source="9" target="10" parent="1">
+  <mxGeometry relative="1" as="geometry"/>
+</mxCell>
+
+<!-- Slot Yes -->
+<mxCell id="28" value="Yes" style="edgeStyle=orthogonalEdgeStyle;" edge="1" source="9" target="11" parent="1">
+  <mxGeometry relative="1" as="geometry"/>
+</mxCell>
+
+<mxCell id="29" edge="1" source="11" target="12" parent="1"><mxGeometry relative="1" as="geometry"/></mxCell>
+<mxCell id="30" edge="1" source="12" target="13" parent="1"><mxGeometry relative="1" as="geometry"/></mxCell>
+
+<!-- Loop back from Slot Taken to Select -->
+<mxCell id="31" value="" style="edgeStyle=orthogonalEdgeStyle;" edge="1" source="10" target="7" parent="1">
+  <mxGeometry relative="1" as="geometry">
+    <Array as="points">
+      <mxPoint x="760" y="655"/>
+      <mxPoint x="760" y="450"/>
+    </Array>
+  </mxGeometry>
+</mxCell>
+
+</root></mxGraphModel>
