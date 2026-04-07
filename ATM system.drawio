@@ -1,0 +1,200 @@
+<mxfile host="app.diagrams.net" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36" version="29.6.6">
+  <diagram name="Page-1" id="80hJgCojhmxHTsxjGmci">
+    <mxGraphModel dx="1246" dy="676" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="vMDDoLgLDDNghcpexlrU-7" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};" value="ATM MACHINE" vertex="1">
+          <mxGeometry height="960" width="100" x="325" y="75" as="geometry" />
+        </mxCell>
+        <mxCell id="vMDDoLgLDDNghcpexlrU-43" parent="vMDDoLgLDDNghcpexlrU-7" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};" value="" vertex="1">
+          <mxGeometry height="80" width="10" x="45" y="140" as="geometry" />
+        </mxCell>
+        <mxCell id="vMDDoLgLDDNghcpexlrU-48" parent="vMDDoLgLDDNghcpexlrU-7" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};" value="" vertex="1">
+          <mxGeometry height="100" width="10" x="45" y="250" as="geometry" />
+        </mxCell>
+        <mxCell id="vMDDoLgLDDNghcpexlrU-51" parent="vMDDoLgLDDNghcpexlrU-7" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};" value="" vertex="1">
+          <mxGeometry height="170" width="10" x="45" y="510" as="geometry" />
+        </mxCell>
+        <mxCell id="vMDDoLgLDDNghcpexlrU-52" parent="vMDDoLgLDDNghcpexlrU-7" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};" value="" vertex="1">
+          <mxGeometry height="205" width="10" x="45" y="755" as="geometry" />
+        </mxCell>
+        <mxCell id="vMDDoLgLDDNghcpexlrU-8" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};" value="user" vertex="1">
+          <mxGeometry height="960" width="100" x="80" y="80" as="geometry" />
+        </mxCell>
+        <mxCell id="vMDDoLgLDDNghcpexlrU-9" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};" value="bank system" vertex="1">
+          <mxGeometry height="890" width="100" x="540" y="80" as="geometry" />
+        </mxCell>
+        <mxCell id="vMDDoLgLDDNghcpexlrU-47" parent="vMDDoLgLDDNghcpexlrU-9" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};" value="" vertex="1">
+          <mxGeometry height="220" width="10" x="45" y="130" as="geometry" />
+        </mxCell>
+        <mxCell id="vMDDoLgLDDNghcpexlrU-53" parent="vMDDoLgLDDNghcpexlrU-9" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};" value="" vertex="1">
+          <mxGeometry height="110" width="10" x="45" y="780" as="geometry" />
+        </mxCell>
+        <mxCell id="vMDDoLgLDDNghcpexlrU-14" edge="1" parent="1" style="endArrow=open;endFill=1;endSize=12;html=1;rounded=0;" value="">
+          <mxGeometry relative="1" width="160" as="geometry">
+            <Array as="points">
+              <mxPoint x="210" y="160" />
+            </Array>
+            <mxPoint x="150" y="160" as="sourcePoint" />
+            <mxPoint x="340" y="160" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="vMDDoLgLDDNghcpexlrU-15" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="insert card&amp;nbsp;" vertex="1">
+          <mxGeometry height="50" width="60" x="200" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="vMDDoLgLDDNghcpexlrU-16" edge="1" parent="1" style="endArrow=open;endFill=1;endSize=12;html=1;rounded=0;" value="">
+          <mxGeometry relative="1" width="160" as="geometry">
+            <Array as="points" />
+            <mxPoint x="370" y="229" as="sourcePoint" />
+            <mxPoint x="590" y="229" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="vMDDoLgLDDNghcpexlrU-17" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="request pin" vertex="1">
+          <mxGeometry height="30" width="60" x="450" y="200" as="geometry" />
+        </mxCell>
+        <mxCell id="vMDDoLgLDDNghcpexlrU-18" edge="1" parent="1" source="vMDDoLgLDDNghcpexlrU-7" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endSize=8;curved=0;rounded=0;" target="vMDDoLgLDDNghcpexlrU-8" value="enter pin">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="240" y="280" />
+            </Array>
+            <mxPoint x="280" y="250" as="sourcePoint" />
+            <mxPoint x="200" y="250" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="vMDDoLgLDDNghcpexlrU-20" edge="1" parent="1" source="vMDDoLgLDDNghcpexlrU-7" style="endArrow=open;endFill=1;endSize=12;html=1;rounded=0;" target="vMDDoLgLDDNghcpexlrU-9" value="">
+          <mxGeometry relative="1" width="160" as="geometry">
+            <Array as="points">
+              <mxPoint x="420" y="360" />
+              <mxPoint x="500" y="360" />
+            </Array>
+            <mxPoint x="350" y="270" as="sourcePoint" />
+            <mxPoint x="510" y="270" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="vMDDoLgLDDNghcpexlrU-21" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="verify pin" vertex="1">
+          <mxGeometry height="30" width="60" x="450" y="340" as="geometry" />
+        </mxCell>
+        <mxCell id="vMDDoLgLDDNghcpexlrU-22" edge="1" parent="1" source="vMDDoLgLDDNghcpexlrU-9" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endSize=8;curved=0;rounded=0;" target="vMDDoLgLDDNghcpexlrU-7" value="valid/invaid">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="500" y="410" />
+            </Array>
+            <mxPoint x="505" y="420" as="sourcePoint" />
+            <mxPoint x="425" y="420" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="vMDDoLgLDDNghcpexlrU-23" connectable="0" parent="vMDDoLgLDDNghcpexlrU-22" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="v" vertex="1">
+          <mxGeometry relative="1" x="0.0045" y="-1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="vMDDoLgLDDNghcpexlrU-24" edge="1" parent="1" source="vMDDoLgLDDNghcpexlrU-8" style="endArrow=open;endFill=1;endSize=12;html=1;rounded=0;" target="vMDDoLgLDDNghcpexlrU-9" value="">
+          <mxGeometry relative="1" width="160" as="geometry">
+            <Array as="points">
+              <mxPoint x="360" y="540" />
+            </Array>
+            <mxPoint x="280" y="549" as="sourcePoint" />
+            <mxPoint x="440" y="549" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="vMDDoLgLDDNghcpexlrU-25" connectable="0" parent="vMDDoLgLDDNghcpexlrU-24" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="select&amp;nbsp; wiithdraw and enter ammount&amp;nbsp;" vertex="1">
+          <mxGeometry relative="1" x="-0.0891" y="2" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="vMDDoLgLDDNghcpexlrU-26" edge="1" parent="1" source="vMDDoLgLDDNghcpexlrU-7" style="endArrow=open;endFill=1;endSize=12;html=1;rounded=0;" target="vMDDoLgLDDNghcpexlrU-9" value="">
+          <mxGeometry relative="1" width="160" as="geometry">
+            <Array as="points">
+              <mxPoint x="460" y="610" />
+            </Array>
+            <mxPoint x="350" y="750" as="sourcePoint" />
+            <mxPoint x="510" y="750" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="vMDDoLgLDDNghcpexlrU-27" connectable="0" parent="vMDDoLgLDDNghcpexlrU-26" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="check balance" vertex="1">
+          <mxGeometry relative="1" x="-0.05" y="-3" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="vMDDoLgLDDNghcpexlrU-29" edge="1" parent="1" source="vMDDoLgLDDNghcpexlrU-9" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endSize=8;curved=0;rounded=0;" target="vMDDoLgLDDNghcpexlrU-7" value="balance info">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="460" y="680" />
+            </Array>
+            <mxPoint x="470" y="750" as="sourcePoint" />
+            <mxPoint x="390" y="750" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="vMDDoLgLDDNghcpexlrU-30" edge="1" parent="1" source="vMDDoLgLDDNghcpexlrU-7" style="endArrow=open;endFill=1;endSize=12;html=1;rounded=0;" value="">
+          <mxGeometry relative="1" width="160" as="geometry">
+            <Array as="points">
+              <mxPoint x="590.5" y="750" />
+            </Array>
+            <mxPoint x="400" y="750" as="sourcePoint" />
+            <mxPoint x="590.5" y="750" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="vMDDoLgLDDNghcpexlrU-31" connectable="0" parent="vMDDoLgLDDNghcpexlrU-30" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="despense cash" vertex="1">
+          <mxGeometry relative="1" x="0.0271" y="-2" as="geometry">
+            <mxPoint x="1" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="vMDDoLgLDDNghcpexlrU-32" edge="1" parent="1" source="vMDDoLgLDDNghcpexlrU-7" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endSize=8;curved=0;rounded=0;" target="vMDDoLgLDDNghcpexlrU-8" value="recieve cash">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="180" y="840" />
+            </Array>
+            <mxPoint x="470" y="880" as="sourcePoint" />
+            <mxPoint x="390" y="880" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="vMDDoLgLDDNghcpexlrU-33" edge="1" parent="1" source="vMDDoLgLDDNghcpexlrU-7" style="endArrow=open;endFill=1;endSize=12;html=1;rounded=0;" value="">
+          <mxGeometry relative="1" width="160" as="geometry">
+            <mxPoint x="430" y="880" as="sourcePoint" />
+            <mxPoint x="590" y="880" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="vMDDoLgLDDNghcpexlrU-34" connectable="0" parent="vMDDoLgLDDNghcpexlrU-33" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="updataet balance" vertex="1">
+          <mxGeometry relative="1" x="-0.0612" y="3" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="vMDDoLgLDDNghcpexlrU-35" edge="1" parent="1" style="endArrow=open;endFill=1;endSize=12;html=1;rounded=0;" target="vMDDoLgLDDNghcpexlrU-9" value="">
+          <mxGeometry relative="1" width="160" as="geometry">
+            <mxPoint x="380" y="960" as="sourcePoint" />
+            <mxPoint x="550" y="960" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="vMDDoLgLDDNghcpexlrU-36" connectable="0" parent="vMDDoLgLDDNghcpexlrU-35" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="print receipt" vertex="1">
+          <mxGeometry relative="1" x="-0.074" y="-3" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="vMDDoLgLDDNghcpexlrU-37" edge="1" parent="1" source="vMDDoLgLDDNghcpexlrU-7" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endSize=8;curved=0;rounded=0;" value="take reciept&amp;nbsp;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="210" y="1019" as="sourcePoint" />
+            <mxPoint x="130" y="1019" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="vMDDoLgLDDNghcpexlrU-44" edge="1" parent="1" source="vMDDoLgLDDNghcpexlrU-8" style="endArrow=open;endFill=1;endSize=12;html=1;rounded=0;" target="vMDDoLgLDDNghcpexlrU-7" value="">
+          <mxGeometry relative="1" width="160" as="geometry">
+            <Array as="points">
+              <mxPoint x="250" y="330" />
+            </Array>
+            <mxPoint x="150" y="310" as="sourcePoint" />
+            <mxPoint x="320" y="310" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="vMDDoLgLDDNghcpexlrU-46" connectable="0" parent="vMDDoLgLDDNghcpexlrU-44" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="pin enter&amp;nbsp;" vertex="1">
+          <mxGeometry relative="1" x="-0.1509" as="geometry">
+            <mxPoint x="1" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="vMDDoLgLDDNghcpexlrU-50" parent="1" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};" value="" vertex="1">
+          <mxGeometry height="250" width="10" x="590" y="520" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
